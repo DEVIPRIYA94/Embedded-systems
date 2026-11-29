@@ -1,0 +1,84 @@
+**********************************************************
+                 EB Bill Calculation
+**********************************************************
+
+            Enter the data of the consumer
+
+Enter the number of data entries =4
+
+ Enter the Consumer No:101
+
+ Enter the Name:Priya
+
+ Select Category:
+1.House(Single phase)
+2.LT Commercial(LT-V)
+3.LT Industrial(LT-III B)
+4.HT Industrial
+Enter Choice:1
+
+ Enter the Units consumed:450
+
+---------------BILL FOR Priya---------------
+Energy Charge  : Rs. 1255.00
+TOTAL BILL   : Rs.  1255.00
+
+
+ Enter the Consumer No:102
+
+ Enter the Name:Santhu
+
+ Select Category:
+1.House(Single phase)
+2.LT Commercial(LT-V)
+3.LT Industrial(LT-III B)
+4.HT Industrial
+Enter Choice:2
+
+ Enter the Units consumed:80
+Enter the load(kW):2
+
+---------------BILL FOR Santhu---------------
+Energy Charge  : Rs. 532.00
+Fixed Charge  : Rs. 220.00
+Electricity Duty : Rs. 0.00
+TOTAL BILL   : Rs.  752.00
+
+
+ Enter the Consumer No:103
+
+ Enter the Name:Devipriya
+
+ Select Category:
+1.House(Single phase)
+2.LT Commercial(LT-V)
+3.LT Industrial(LT-III B)
+4.HT Industrial
+Enter Choice:3
+
+ Enter the Units consumed:200
+
+---------------BILL FOR Devipriya---------------
+Energy Charge  : Rs. 1650.00
+Electricity Duty : Rs.82.50
+TOTAL BILL   : Rs.  1732.50
+
+
+ Enter the Consumer No:104
+
+ Enter the Name:Kavi
+
+ Select Category:
+1.House(Single phase)
+2.LT Commercial(LT-V)
+3.LT Industrial(LT-III B)
+4.HT Industrial
+Enter Choice:4
+
+ Enter the Units consumed:500
+Enter the Demand load(kW):10
+
+---------------BILL FOR Kavi---------------
+Energy Charge  : Rs. 3750.00
+Demand Charge : Rs. 1000.00
+TOTAL BILL   : Rs.  4750.00
